@@ -1,0 +1,111 @@
+{
+  "data": [
+    {
+      "chainName": "avalanche",
+      "chainID": 43114,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/avalanche.png",
+      "userAddress": "",
+      "balances": null
+    },
+    {
+      "chainName": "hyperevm",
+      "chainID": 999,
+      "chainLogo": "https://storage.googleapis.com/ks-setting-1d682dca/5735d731-d5da-4ba4-af94-2e945110130c1750316953655.png",
+      "userAddress": "",
+      "balances": null
+    },
+    {
+      "chainName": "sonic",
+      "chainID": 146,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/sonic.png",
+      "userAddress": "",
+      "balances": null
+    },
+    {
+      "chainName": "unichain",
+      "chainID": 130,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/unichain.png",
+      "userAddress": "",
+      "balances": null
+    },
+    {
+      "chainName": "berachain",
+      "chainID": 80094,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/berachain.png",
+      "userAddress": "",
+      "balances": null
+    },
+    {
+      "chainName": "ronin",
+      "chainID": 2020,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/ronin.png",
+      "userAddress": "",
+      "balances": null
+    },
+    {
+      "chainName": "arbitrum",
+      "chainID": 42161,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/arbitrum.png",
+      "userAddress": "",
+      "balances": null
+    },
+    {
+      "chainName": "base",
+      "chainID": 8453,
+      "chainLogo": "https://raw.githubusercontent.com/KYRDTeam/chain-config/main/chain/base.png",
+      "userAddress": "",
+      "balances": null
+    },
+    {
+      "chainName": "optimism",
+      "chainID": 10,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/optimism.png",
+      "userAddress": "",
+      "balances": null
+    },
+    {
+      "chainName": "bsc",
+      "chainID": 56,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/bsc.png",
+      "userAddress": "",
+      "balances": [
+        {
+          "name": "Venus",
+          "balances": []
+        }
+      ]
+    },
+    {
+      "chainName": "polygon",
+      "chainID": 137,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/polygon.png",
+      "userAddress": "",
+      "balances": [
+        {
+          "name": "AaveV2",
+          "balances": []
+        }
+      ]
+    },
+    {
+      "chainName": "ethereum",
+      "chainID": 1,
+      "chainLogo": "https://files.krystal.app/DesignAssets/chains/ethereum.png",
+      "userAddress": "",
+      "balances": [
+        {
+          "name": "AaveV2",
+          "balances": []
+        },
+        {
+          "name": "AaveV1",
+          "balances": []
+        },
+        {
+          "name": "Compound",
+          "balances": []
+        }
+      ]
+    }
+  ]
+}

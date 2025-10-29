@@ -1,0 +1,28 @@
+{
+  "statsByChain": {
+    "all": {
+      "openPositionCount": 0,
+      "closedPositionCount": 0,
+      "unclaimedFees": 0,
+      "earning24h": 0,
+      "feeEarned24h": 0,
+      "farmReward24h": 0,
+      "totalFeeEarned": 0,
+      "yesterdayEarning": 0,
+      "apr": 0,
+      "feeApr": 0,
+      "farmApr": 0,
+      "protocols": null,
+      "pnl": 0,
+      "initialUnderlyingValue": 0,
+      "currentLiquidityValue": 0,
+      "currentPositionValue": 0,
+      "currentLpValue": 0,
+      "compareWithHodl": 0,
+      "returnOnInvestment": 0,
+      "totalDepositValue": 0,
+      "totalWithdrawValue": 0,
+      "totalGasUsed": 0
+    }
+  }
+}

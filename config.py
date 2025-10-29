@@ -1,0 +1,7 @@
+CONFIG = {
+    'TELEGRAM_BOT_TOKEN': '8337255236:AAEUxi8gBCrZcvxTwEMhyPdb0MWby_zSC2Y',
+    'TELEGRAM_CHAT_ID': '247169314', 
+    'WALLET_ADDRESS': '0x5ca2af41aedb62a7dd7e94581b729bfe4fdad75f',
+    'POLLING_INTERVAL': 1800,
+    'API_BASE_URL': 'https://api.krystal.app'
+}
